@@ -1,9 +1,9 @@
 # Falak Privacy Policy
 
 **Effective date:** 20 October 2026
-**Last updated:** 5 November 2026
+**Last updated:** 5 December 2026
 
-Falak ("the app", "we", "us") is published by Sawa. Package: com.sawa.falak. This policy explains what the app does with information. The short version: Falak has no accounts and no server of ours. Your location, sensor readings and camera images are used on your device only. The Google services listed below (ads and purchases) have their own data practices, which we describe as accurately as we can.
+Falak ("the app", "we", "us") is published by Sawa. Package: com.sawa.falak. This policy explains what the app does with information. The short version: Falak has no accounts and no server of ours. Your location, sensor readings and camera images are used on your device only. The Google and Apple services listed below (ads, purchases and, from version 1.0.4 and only if you allow it, diagnostics) have their own data practices, which we describe as accurately as we can.
 
 ## 1. What we do not do
 
@@ -26,6 +26,7 @@ Falak ("the app", "we", "us") is published by Sawa. Package: com.sawa.falak. Thi
 | Images you share (Hilal Night card, camera photos) | Let you share a result or a photo | Only the app you pick in the system share sheet, and only when you tap Share. We do not see it | What the receiving app keeps is up to that app | Do not tap Share |
 | Advertising data (see section 4: advertising ID, IP address, device and app information, ad interactions) | Show ads in the free version, with your consent where required | Google AdMob | Controlled by Google | Consent choices (Privacy options in Settings, where shown); reset or delete your advertising ID, or refuse tracking on iPhone, in your phone's settings; buy Pro to remove ads |
 | Purchase data for Pro (one-time unlock) | Process the purchase and let you restore it | Google Play on Android, Apple on iPhone | Controlled by Google Play or Apple | Restore Purchases in the app; manage purchases in your store account |
+| Diagnostics, from version 1.0.4 and only if you allow it: crash reports and basic usage statistics (see section 5) | Find and fix crashes and learn which features are used | Google (Firebase Crashlytics and Google Analytics for Firebase) | Crash reports: 90 days. Analytics data linked to an app instance: up to 14 months; combined statistics may be kept longer | Off by default. Turn it on or off in Settings (Share crash reports and usage stats) |
 | Emails you send to our support address | Reply to you | Us (and our email provider) | As long as needed to handle the request, then deleted | Ask us to delete |
 
 ## 3. Permissions the app uses
@@ -48,12 +49,26 @@ These services run inside the app and receive data directly from your device. We
   - Google Privacy Policy: https://policies.google.com/privacy
   - Google Mobile Ads SDK data disclosure: https://developers.google.com/admob/android/privacy/play-data-disclosure (Android) and https://developers.google.com/admob/ios/privacy/data-disclosure (iPhone)
   - Manage ad personalization: https://myadcenter.google.com
+- **Firebase Crashlytics and Google Analytics for Firebase (diagnostics), from version 1.0.4 and only if you allow it.** See section 5.
+  - Privacy and security in Firebase: https://firebase.google.com/support/privacy
+  - Google Privacy Policy: https://policies.google.com/privacy
 - **Google Play Billing (Pro purchase).** The purchase is handled by Google Play. We receive only the purchase result (whether Pro is unlocked) on your device; we do not see your payment details. https://policies.google.com/privacy and https://play.google.com/about/play-terms/
 - **Apple In-App Purchase (Pro purchase on iPhone).** The purchase is handled by Apple. We receive only the purchase result on your device; we do not see your payment details. https://www.apple.com/legal/privacy/
 
 ## 5. Diagnostics
 
-The current version of Falak contains no crash-reporting or analytics component and sends no diagnostics. Settings shows a "Share diagnostics" switch that is off by default; it has no effect in this version. If a future version adds diagnostics, it will stay off until you allow it, it will be used only to fix problems and improve the app (never for advertising), and we will update this policy before that version is released.
+Versions before 1.0.4 contain no crash-reporting or analytics component and send no diagnostics.
+
+From version 1.0.4, Falak can share crash reports and basic usage statistics. **It is off by default.** Nothing is collected for diagnostics until you tap Share when the app asks, or turn on "Share crash reports and usage stats" in Settings.
+
+If you allow it:
+
+- **Crash reports (Firebase Crashlytics):** what failed in the app (stack trace and error details), the time, your device model, operating system version, app version, the state of the app at the time, and an identifier for this installation.
+- **Usage statistics (Google Analytics for Firebase):** events such as opening a screen, opening Hilal Night, creating or sharing a card, viewing the Pro screen, making or restoring a purchase, and ad requests and displays, with device and app information and an identifier for this installation. Google may derive an approximate region (such as country or city) from your IP address.
+
+Our events do not include your GPS location, your chosen place, your camera images, your name or your contact details. Diagnostics do not use the advertising identifier, and we use them only to fix problems and improve the app, never for advertising or tracking.
+
+You can turn it off in Settings at any time, and collection stops from then on. Data already sent is handled by Google for the retention periods in section 2.
 
 ## 6. Children
 
@@ -61,9 +76,9 @@ Falak is for people aged 13 and over. It is not directed to children under 13 (o
 
 ## 7. Your rights and choices
 
-Because we do not hold your personal data, most choices are on your device: revoke permissions, clear app data, uninstall, reset your advertising ID, change ad consent. If you are in the EEA, the UK or a similar region you may have rights of access, correction, deletion, objection and portability, and the right to complain to your data protection authority. For data held by Google, use Google's tools (https://myaccount.google.com/data-and-privacy). For anything we hold (such as support emails), contact us.
+Because we do not hold your personal data, most choices are on your device: revoke permissions, clear app data, uninstall, reset your advertising ID, change ad consent, turn diagnostics off. If you are in the EEA, the UK or a similar region you may have rights of access, correction, deletion, objection and portability, and the right to complain to your data protection authority. For data held by Google, use Google's tools (https://myaccount.google.com/data-and-privacy). For anything we hold (such as support emails), contact us.
 
-**Legal basis (EEA and UK):** consent for personalized ads; performance of a contract for processing your purchase (by Google Play or Apple); legitimate interest for replying to your messages.
+**Legal basis (EEA and UK):** consent for personalized ads and for diagnostics; performance of a contract for processing your purchase (by Google Play or Apple); legitimate interest for replying to your messages.
 
 ## 8. Security and transfers
 
